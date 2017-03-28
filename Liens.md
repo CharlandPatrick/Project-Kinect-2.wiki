@@ -1,0 +1,2 @@
+Hand control:
+http://code.activestate.com/recipes/578104-openkinect-mouse-control-using-python/?in=user-4179768
